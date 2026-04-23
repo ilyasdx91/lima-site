@@ -1,0 +1,92 @@
+@use '../variables' as *;
+@use '../mixins' as *;
+
+.modules-hero {
+  padding-block: 96px 64px;
+  background:
+    radial-gradient(900px 400px at 0% 0%, rgba($brand-blue, 0.12), transparent 60%),
+    $snow;
+  text-align: center;
+
+  .container { max-width: 820px; }
+
+  h1 { @include h-display; margin: 18px 0 20px; }
+  p { font-size: 19px; color: $text-muted; }
+}
+
+.modules-big {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+
+  @include mq-up($bp-md) { grid-template-columns: repeat(2, 1fr); }
+  @include mq-up($bp-xl) { grid-template-columns: repeat(3, 1fr); }
+}
+
+.module-big {
+  position: relative;
+  padding: 36px 32px;
+  border-radius: $radius-lg;
+  background: $white;
+  border: 1px solid $border;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  transition: transform $t-base, box-shadow $t-base;
+
+  &:hover { transform: translateY(-6px); box-shadow: $shadow-md; }
+
+  &__top {
+    display: flex; align-items: center; justify-content: space-between;
+
+    .num {
+      width: 44px; height: 44px;
+      border-radius: $radius-md;
+      background: $brand-gradient;
+      color: $white; display: grid; place-items: center;
+      font-weight: 800; font-size: 18px;
+      letter-spacing: -0.02em;
+    }
+
+    .tag {
+      padding: 4px 12px; border-radius: $radius-full;
+      font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em;
+      background: rgba($success, 0.1); color: $success-dark;
+    }
+
+    .tag--soon { background: rgba($warning, 0.14); color: darken($warning, 20%); }
+  }
+
+  h3 { font-size: 22px; font-weight: 700; color: $night; letter-spacing: -0.01em; }
+
+  .summary { color: $text-muted; font-size: 15px; line-height: 1.6; }
+
+  .features {
+    display: flex; flex-direction: column; gap: 8px;
+    padding-top: 18px;
+    border-top: 1px solid $border;
+
+    li {
+      display: flex; gap: 10px; align-items: flex-start;
+      font-size: 14px; color: $text;
+
+      &::before {
+        content: '';
+        width: 5px; height: 5px;
+        border-radius: 999px;
+        background: $brand-blue;
+        margin-top: 8px;
+        flex-shrink: 0;
+      }
+    }
+  }
+
+  .users {
+    margin-top: auto;
+    padding-top: 18px;
+    font-size: 13px;
+    color: $text-dim;
+
+    strong { color: $night; font-weight: 600; }
+  }
+}

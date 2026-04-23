@@ -1,0 +1,128 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+
+body {
+  font-family: $font-sans;
+  font-size: 16px;
+  line-height: 1.6;
+  color: $text;
+  background: $bg;
+}
+
+.container {
+  @include container;
+}
+
+.eyebrow {
+  @include eyebrow;
+}
+
+.h-display { @include h-display; }
+.h-section { @include h-section; }
+.h-card    { @include h-card; }
+
+.section {
+  @include section-pad;
+  position: relative;
+}
+
+.section--alt { background: $bg-alt; }
+.section--dark {
+  background: $night;
+  color: $text-inverse;
+  .section__subtitle { color: rgba(255, 255, 255, 0.72); }
+}
+
+.section__head {
+  text-align: center;
+  max-width: 720px;
+  margin: 0 auto 56px;
+
+  .eyebrow { margin-bottom: 18px; }
+
+  h2 {
+    @include h-section;
+    margin-bottom: 16px;
+  }
+}
+
+.section__subtitle {
+  font-size: 18px;
+  color: $text-muted;
+  line-height: 1.6;
+}
+
+.text-gradient { @include text-gradient; }
+
+.grid-auto { @include grid-auto; }
+
+// Buttons
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 14px 26px;
+  border-radius: $radius-full;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: -0.005em;
+  transition: transform $t-base, box-shadow $t-base, background $t-base, color $t-base, border-color $t-base;
+  cursor: pointer;
+  white-space: nowrap;
+
+  &:hover { transform: translateY(-1px); }
+  &:active { transform: translateY(0); }
+}
+
+.btn--primary {
+  background: $brand-gradient;
+  color: $white;
+  box-shadow: $shadow-blue;
+
+  &:hover { box-shadow: 0 16px 40px rgba(0, 102, 255, 0.32); }
+}
+
+.btn--ghost {
+  background: $white;
+  color: $text;
+  border: 1px solid $border-strong;
+
+  &:hover {
+    border-color: $brand-blue;
+    color: $brand-blue;
+  }
+}
+
+.btn--outline-light {
+  background: transparent;
+  color: $white;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+
+  &:hover { border-color: rgba(255, 255, 255, 0.6); background: rgba(255, 255, 255, 0.05); }
+}
+
+.btn--lg {
+  padding: 17px 32px;
+  font-size: 16px;
+}
+
+.btn__arrow {
+  display: inline-block;
+  transition: transform $t-base;
+}
+
+.btn:hover .btn__arrow { transform: translateX(4px); }
+
+// Reveal utility (GSAP target)
+[data-reveal] {
+  opacity: 0;
+  transform: translateY(24px);
+  will-change: transform, opacity;
+}
+
+[data-reveal-stagger] > * {
+  opacity: 0;
+  transform: translateY(20px);
+  will-change: transform, opacity;
+}

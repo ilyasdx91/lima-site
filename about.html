@@ -1,0 +1,164 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0066FF" />
+  <meta name="description" content="Lima — команда, которая 3 года делает ERP для фармацевтического бизнеса. 400+ пользователей, 15+ микросервисов, собственная разработка." />
+  <link rel="icon" type="image/png" href="/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <title>О нас — Lima</title>
+  <script type="module" src="/src/js/main.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <a href="/index.html" class="site-header__logo" aria-label="Lima — на главную"><img src="/logo.png" alt="Lima" /></a>
+    <nav class="site-nav">
+      <a href="/index.html" data-nav="index">Главная</a>
+      <a href="/products.html" data-nav="products">Продукты</a>
+      <a href="/modules.html" data-nav="modules">Модули</a>
+      <a href="/industry.html" data-nav="industry">Фарма</a>
+      <a href="/about.html" data-nav="about">О нас</a>
+      <a href="/contacts.html" data-nav="contacts">Контакты</a>
+    </nav>
+    <a href="/contacts.html" class="btn btn--primary site-header__cta">Запросить демо<span class="btn__arrow">→</span></a>
+    <button class="site-header__burger" aria-label="Меню"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<div class="mobile-menu">
+  <a href="/index.html" data-nav="index">Главная</a>
+  <a href="/products.html" data-nav="products">Продукты</a>
+  <a href="/modules.html" data-nav="modules">Модули</a>
+  <a href="/industry.html" data-nav="industry">Фарма</a>
+  <a href="/about.html" data-nav="about">О нас</a>
+  <a href="/contacts.html" data-nav="contacts">Контакты</a>
+  <a href="/contacts.html" class="btn btn--primary">Запросить демо</a>
+</div>
+
+<main>
+  <section class="about-hero" data-hero-reveal>
+    <div class="container">
+      <span class="eyebrow" data-hero-eyebrow>О платформе</span>
+      <h1 data-hero-title>Мы делаем Lima с 2023 года. Каждый день.</h1>
+      <p data-hero-lede>Lima — не мигрированный универсальный ERP. Это продукт, спроектированный экспертами фарм-отрасли под реальные боли медпредставителей, менеджеров и руководства фарм-компаний в регионе СНГ.</p>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="stats-strip">
+    <div class="container">
+      <div class="stat"><strong><span data-counter="3">0</span></strong><span>года в продакшене</span></div>
+      <div class="stat"><strong><span data-counter="400" data-suffix="+">0+</span></strong><span>активных пользователей</span></div>
+      <div class="stat"><strong><span data-counter="15" data-suffix="+">0+</span></strong><span>микросервисов</span></div>
+      <div class="stat"><strong><span data-counter="4">0</span></strong><span>языка интерфейса</span></div>
+    </div>
+  </section>
+
+  <!-- VALUES -->
+  <section class="section">
+    <div class="container">
+      <header class="section__head" data-reveal>
+        <span class="eyebrow">Принципы</span>
+        <h2>Как мы делаем продукт</h2>
+      </header>
+
+      <div class="values-grid" data-reveal-stagger>
+        <article class="value-card">
+          <div class="v-ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div>
+          <h4>Глубокий R&D</h4>
+          <p>Мы ходим в поле с медпредставителями и сидим в отделах продаж, чтобы понять реальные процессы до строчки кода.</p>
+        </article>
+        <article class="value-card">
+          <div class="v-ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8 12l3 3 5-6"/></svg></div>
+          <h4>Качество и устойчивость</h4>
+          <p>15+ независимых микросервисов, автотесты, CI/CD, аудит действий. 3 года в проде без крупных инцидентов.</p>
+        </article>
+        <article class="value-card">
+          <div class="v-ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 12H8M20 12l-4-4M20 12l-4 4"/><path d="M4 4v16"/></svg></div>
+          <h4>Открытость к интеграциям</h4>
+          <p>REST API, API Gateway, двусторонняя синхронизация с 1С УТ, интеграции с Yandex Maps, Telegram, Gemini.</p>
+        </article>
+        <article class="value-card">
+          <div class="v-ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg></div>
+          <h4>Быстрая поддержка</h4>
+          <p>Выделенный менеджер, горячая линия, обучение, доработки под специфику — работаем как технологический партнёр, а не вендор.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIMELINE -->
+  <section class="section section--alt">
+    <div class="container">
+      <header class="section__head" data-reveal>
+        <span class="eyebrow">Путь продукта</span>
+        <h2>От первого визита до 400+ пользователей</h2>
+      </header>
+
+      <ul class="timeline" data-reveal-stagger>
+        <li>
+          <div class="y">2023</div>
+          <div class="txt">
+            <h4>Старт разработки</h4>
+            <p>Первая версия CRM для медицинских представителей. Базовый учёт визитов, справочники, статусы.</p>
+          </div>
+        </li>
+        <li>
+          <div class="y">2024</div>
+          <div class="txt">
+            <h4>Мобильный агент и интеграция с 1С</h4>
+            <p>Запуск PWA для полевых сотрудников, двусторонняя синхронизация с 1С УТ, ценовые матрицы, логистика.</p>
+          </div>
+        </li>
+        <li>
+          <div class="y">2025</div>
+          <div class="txt">
+            <h4>Автономный склад, касса и AI</h4>
+            <p>Собственный модуль склада и кассы — Lima перестала зависеть от 1С. Голосовой ассистент на Gemini в агенте.</p>
+          </div>
+        </li>
+        <li>
+          <div class="y">2026</div>
+          <div class="txt">
+            <h4>Новая CRM и расширение</h4>
+            <p>Переход на crmNew, модуль снабжения в разработке, миграция MS SQL → PostgreSQL, новые регионы.</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section">
+    <div class="container">
+      <div class="cta-panel" data-reveal>
+        <h2>Поговорим о вашей компании</h2>
+        <p>Расскажите о процессах, а мы подскажем, что из Lima решит ваши задачи быстрее всего.</p>
+        <div class="btn-group">
+          <a href="/contacts.html" class="btn btn--primary btn--lg">Связаться с нами<span class="btn__arrow">→</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="site-footer__brand">
+      <div class="brand-row"><img src="/logo.png" alt="Lima" /></div>
+      <p>Light Intellectual Management Accounting. ERP + CRM для фармацевтических компаний.</p>
+    </div>
+    <div class="site-footer__col"><h4>Платформа</h4><ul><li><a href="/products.html">Продукты</a></li><li><a href="/modules.html">Модули</a></li><li><a href="/industry.html">Фарма</a></li></ul></div>
+    <div class="site-footer__col"><h4>Компания</h4><ul><li><a href="/about.html">О нас</a></li><li><a href="/contacts.html">Контакты</a></li><li><a href="/contacts.html">Демо</a></li></ul></div>
+    <div class="site-footer__col"><h4>Контакты</h4><ul><li><a href="mailto:info@limacrm.uz">info@limacrm.uz</a></li><li><a href="tel:+998901234567">+998 90 123 45 67</a></li><li><a href="https://t.me/LimaCRM" target="_blank" rel="noopener">Telegram: @LimaCRM</a></li></ul></div>
+  </div>
+  <div class="site-footer__bottom"><span>© 2026 Lima. Все права защищены.</span><span>Ташкент, Узбекистан</span></div>
+</footer>
+
+</body>
+</html>

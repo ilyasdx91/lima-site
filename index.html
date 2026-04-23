@@ -1,0 +1,661 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0066FF" />
+  <meta name="description" content="Lima — ERP и CRM-платформа для фармацевтического бизнеса. Автоматизация работы медпредставителей, дистрибуции, склада, логистики и аналитики." />
+  <link rel="icon" type="image/png" href="/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <title>Lima — ERP для фармацевтического бизнеса</title>
+  <script type="module" src="/src/js/main.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <a href="/index.html" class="site-header__logo" aria-label="Lima — на главную">
+      <img src="/logo.png" alt="Lima" />
+    </a>
+
+    <nav class="site-nav" aria-label="Главная навигация">
+      <a href="/index.html" data-nav="index">Главная</a>
+      <a href="/products.html" data-nav="products">Продукты</a>
+      <a href="/modules.html" data-nav="modules">Модули</a>
+      <a href="/industry.html" data-nav="industry">Фарма</a>
+      <a href="/about.html" data-nav="about">О нас</a>
+      <a href="/contacts.html" data-nav="contacts">Контакты</a>
+    </nav>
+
+    <a href="/contacts.html" class="btn btn--primary site-header__cta">
+      Запросить демо
+      <span class="btn__arrow">→</span>
+    </a>
+
+    <button class="site-header__burger" aria-label="Меню">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div class="mobile-menu">
+  <a href="/index.html" data-nav="index">Главная</a>
+  <a href="/products.html" data-nav="products">Продукты</a>
+  <a href="/modules.html" data-nav="modules">Модули</a>
+  <a href="/industry.html" data-nav="industry">Фарма</a>
+  <a href="/about.html" data-nav="about">О нас</a>
+  <a href="/contacts.html" data-nav="contacts">Контакты</a>
+  <a href="/contacts.html" class="btn btn--primary">Запросить демо</a>
+</div>
+
+<main>
+  <!-- HERO -->
+  <section class="hero" data-hero-reveal>
+    <div class="container">
+      <div class="hero__grid">
+        <div>
+          <span class="eyebrow" data-hero-eyebrow>
+            <span style="width:8px;height:8px;border-radius:999px;background:#00CC66;display:inline-block"></span>
+            ERP + CRM для фармацевтики
+          </span>
+
+          <h1 class="hero__title" data-hero-title>
+            Единая платформа <span>для фармацевтического</span> бизнеса
+          </h1>
+
+          <p class="hero__lede" data-hero-lede>
+            От визита медицинского представителя до доставки препарата — все процессы в одной экосистеме. Работает автономно или с 1С УТ, подходит холдингам и растущим компаниям.
+          </p>
+
+          <div class="hero__actions" data-hero-actions>
+            <a href="/contacts.html" class="btn btn--primary btn--lg">
+              Запросить демо
+              <span class="btn__arrow">→</span>
+            </a>
+            <a href="/products.html" class="btn btn--ghost btn--lg">
+              Смотреть продукты
+            </a>
+          </div>
+
+          <div class="hero__trust" data-hero-trust>
+            <div class="hero__trust-item">
+              <strong>3 года</strong>
+              <span>в продакшене</span>
+            </div>
+            <div class="hero__trust-item">
+              <strong>400+</strong>
+              <span>активных пользователей</span>
+            </div>
+            <div class="hero__trust-item">
+              <strong>15+</strong>
+              <span>микросервисов</span>
+            </div>
+            <div class="hero__trust-item">
+              <strong>8</strong>
+              <span>функциональных модулей</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__visual" data-hero-visual>
+          <div class="mock mock--dash">
+            <div class="mock-header">
+              <span class="dot dot--r"></span>
+              <span class="dot dot--y"></span>
+              <span class="dot dot--g"></span>
+            </div>
+            <div class="mock-cards">
+              <div class="mock-card">
+                <div class="label">Визиты</div>
+                <div class="value">1 284</div>
+                <div class="trend">↑ +35% к плану</div>
+              </div>
+              <div class="mock-card">
+                <div class="label">Заказы</div>
+                <div class="value">586</div>
+                <div class="trend">↑ +22% месяц</div>
+              </div>
+              <div class="mock-card">
+                <div class="label">Активные МП</div>
+                <div class="value">142</div>
+                <div class="trend">↑ +4 на неделе</div>
+              </div>
+            </div>
+            <div class="mock-chart" aria-hidden="true">
+              <svg viewBox="0 0 400 110" preserveAspectRatio="none">
+                <defs>
+                  <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#0066FF" stop-opacity="0.35"/>
+                    <stop offset="100%" stop-color="#0066FF" stop-opacity="0"/>
+                  </linearGradient>
+                </defs>
+                <path d="M0,85 L40,70 L80,75 L120,55 L160,60 L200,40 L240,45 L280,28 L320,35 L360,20 L400,25 L400,110 L0,110 Z" fill="url(#g1)"/>
+                <path d="M0,85 L40,70 L80,75 L120,55 L160,60 L200,40 L240,45 L280,28 L320,35 L360,20 L400,25" fill="none" stroke="#0066FF" stroke-width="2.5"/>
+              </svg>
+            </div>
+            <div class="mock-row">
+              <div class="pill pill--accent"></div>
+              <div class="pill"></div>
+              <div class="pill"></div>
+            </div>
+            <div class="mock-row">
+              <div class="pill"></div>
+              <div class="pill pill--accent"></div>
+              <div class="pill"></div>
+            </div>
+          </div>
+
+          <div class="mock mock--widget">
+            <div class="widget-title">Визиты сегодня — онлайн</div>
+            <div class="widget-visit">
+              <div class="avatar">АК</div>
+              <div class="txt">
+                <div class="name">Аптека №12</div>
+                <div class="meta">10:42 · GPS ✓</div>
+              </div>
+              <span class="status"></span>
+            </div>
+            <div class="widget-visit">
+              <div class="avatar">ЛП</div>
+              <div class="txt">
+                <div class="name">ЛПУ «Здоровье»</div>
+                <div class="meta">11:18 · GPS ✓</div>
+              </div>
+              <span class="status"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="stats-strip">
+    <div class="container">
+      <div class="stat">
+        <strong><span data-counter="35" data-suffix="%">0%</span></strong>
+        <span>рост количества визитов</span>
+      </div>
+      <div class="stat">
+        <strong><span data-counter="50" data-prefix="−" data-suffix="%">0%</span></strong>
+        <span>времени на обработку заказов</span>
+      </div>
+      <div class="stat">
+        <strong><span data-counter="25" data-suffix="%">0%</span></strong>
+        <span>рост продаж у клиентов</span>
+      </div>
+      <div class="stat">
+        <strong><span data-counter="8.2" data-decimals="1" data-suffix="/10">0/10</span></strong>
+        <span>NPS у холдинга (400+ МП)</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- CAROUSEL: use cases -->
+  <section class="section usecases">
+    <div class="container">
+      <header class="section__head usecases__head" data-reveal>
+        <span class="eyebrow">Сценарии использования</span>
+        <h2>Что вы хотите автоматизировать?</h2>
+        <p class="section__subtitle">Lima закрывает полный фарм-цикл. Нажмите на блок — покажем сценарий в действии на демо.</p>
+      </header>
+
+      <div class="usecases__carousel" data-carousel>
+        <button class="usecases__nav usecases__nav--prev" data-carousel-prev aria-label="Предыдущий">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+        </button>
+
+        <div class="usecases__viewport">
+          <div class="usecases__track" data-carousel-track>
+            <!-- Card 1: Visits -->
+            <article class="uc-card uc-card--violet">
+              <div class="uc-card__top">
+                <h3>Визиты медпредставителей</h3>
+                <span class="uc-card__tag">Agent PWA</span>
+              </div>
+              <div class="uc-card__mock">
+                <div class="uc-mini uc-mini--phone">
+                  <div class="uc-mini__notch"></div>
+                  <div class="uc-mini__head">Сегодня · 4 из 7</div>
+                  <div class="uc-mini__item">
+                    <div class="uc-mini__t">10:42 · ЛПУ «Здоровье»</div>
+                    <div class="uc-mini__h">Презентация: Амоксиклав 500мг</div>
+                    <div class="uc-mini__b"><span>GPS ✓</span><span class="ok">Выписывает</span></div>
+                  </div>
+                  <div class="uc-mini__item">
+                    <div class="uc-mini__t">11:18 · Аптека №12</div>
+                    <div class="uc-mini__h">Бронь: заказ №4182</div>
+                    <div class="uc-mini__b"><span>₽64 200</span><span>12 позиций</span></div>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Card 2: Sales -->
+            <article class="uc-card uc-card--mint">
+              <div class="uc-card__top">
+                <h3>Заказы и дистрибуция</h3>
+                <span class="uc-card__tag">CRM</span>
+              </div>
+              <div class="uc-card__mock">
+                <div class="uc-mini uc-mini--table">
+                  <div class="uc-mini__head">crm.lima.uz / orders</div>
+                  <div class="uc-row"><span class="uc-av">АС</span><span class="uc-nm">Аптека «Сияние»</span><span class="uc-st uc-st--ok">Отгружен</span><span class="uc-am">₽284 000</span></div>
+                  <div class="uc-row"><span class="uc-av">ФМ</span><span class="uc-nm">ФарМедика</span><span class="uc-st uc-st--wait">На складе</span><span class="uc-am">₽156 200</span></div>
+                  <div class="uc-row"><span class="uc-av">ВЦ</span><span class="uc-nm">Вита Центр</span><span class="uc-st uc-st--ok">Отгружен</span><span class="uc-am">₽98 500</span></div>
+                  <div class="uc-row"><span class="uc-av">ЛФ</span><span class="uc-nm">Лекфарм</span><span class="uc-st uc-st--warn">Согласование</span><span class="uc-am">₽445 100</span></div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Card 3: Warehouse -->
+            <article class="uc-card uc-card--orange">
+              <div class="uc-card__top">
+                <h3>Склад и партии</h3>
+                <span class="uc-card__tag">ERP</span>
+              </div>
+              <div class="uc-card__mock">
+                <div class="uc-mini uc-mini--stock">
+                  <div class="uc-mini__head">Партионный учёт</div>
+                  <div class="uc-stock">
+                    <div class="uc-stock__box">
+                      <div class="uc-stock__lbl">Амоксиклав 500</div>
+                      <div class="uc-stock__val">1 284 <span>уп.</span></div>
+                      <div class="uc-stock__exp">до 12.2027</div>
+                    </div>
+                    <div class="uc-stock__box">
+                      <div class="uc-stock__lbl">Нимесил пор.</div>
+                      <div class="uc-stock__val">584 <span>уп.</span></div>
+                      <div class="uc-stock__exp uc-stock__exp--warn">до 04.2026</div>
+                    </div>
+                    <div class="uc-stock__box">
+                      <div class="uc-stock__lbl">Флуимуцил 600</div>
+                      <div class="uc-stock__val">912 <span>уп.</span></div>
+                      <div class="uc-stock__exp">до 09.2027</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Card 4: Analytics -->
+            <article class="uc-card uc-card--blue">
+              <div class="uc-card__top">
+                <h3>Аналитика и KPI</h3>
+                <span class="uc-card__tag">BI</span>
+              </div>
+              <div class="uc-card__mock">
+                <div class="uc-mini uc-mini--chart">
+                  <div class="uc-mini__head">KPI медпредставителей</div>
+                  <div class="uc-kpis">
+                    <div class="uc-kpi"><div class="uc-kpi__l">Визиты</div><div class="uc-kpi__v">1 284</div></div>
+                    <div class="uc-kpi"><div class="uc-kpi__l">Конверсия</div><div class="uc-kpi__v">68%</div></div>
+                  </div>
+                  <svg class="uc-bars" viewBox="0 0 200 80" preserveAspectRatio="none">
+                    <rect x="10" y="40" width="20" height="30" rx="3" fill="#0066FF"/>
+                    <rect x="40" y="25" width="20" height="45" rx="3" fill="#0066FF"/>
+                    <rect x="70" y="15" width="20" height="55" rx="3" fill="#00AAFF"/>
+                    <rect x="100" y="32" width="20" height="38" rx="3" fill="#0066FF"/>
+                    <rect x="130" y="10" width="20" height="60" rx="3" fill="#00AAFF"/>
+                    <rect x="160" y="20" width="20" height="50" rx="3" fill="#0066FF"/>
+                  </svg>
+                </div>
+              </div>
+            </article>
+
+            <!-- Card 5: Logistics -->
+            <article class="uc-card uc-card--pink">
+              <div class="uc-card__top">
+                <h3>Логистика и маршруты</h3>
+                <span class="uc-card__tag">Delivery</span>
+              </div>
+              <div class="uc-card__mock">
+                <div class="uc-mini uc-mini--map">
+                  <div class="uc-mini__head">Курьеры онлайн · 12</div>
+                  <div class="uc-map">
+                    <svg viewBox="0 0 240 120" preserveAspectRatio="none">
+                      <path d="M10,100 Q70,30 130,70 T230,20" fill="none" stroke="#FF4488" stroke-width="2" stroke-dasharray="4 4"/>
+                      <circle cx="10" cy="100" r="6" fill="#FF4488"/>
+                      <circle cx="130" cy="70" r="5" fill="#fff" stroke="#FF4488" stroke-width="2"/>
+                      <circle cx="230" cy="20" r="6" fill="#FF4488"/>
+                    </svg>
+                  </div>
+                  <div class="uc-map__items">
+                    <div class="uc-map__item"><span class="uc-map__dot"></span>Курьер · маршрут №3 · 4 точки</div>
+                    <div class="uc-map__item"><span class="uc-map__dot uc-map__dot--ok"></span>Доставлено: 8 / 12 на сегодня</div>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Card 6: Integration -->
+            <article class="uc-card uc-card--slate">
+              <div class="uc-card__top">
+                <h3>Интеграция с 1С УТ</h3>
+                <span class="uc-card__tag">Sync</span>
+              </div>
+              <div class="uc-card__mock">
+                <div class="uc-mini uc-mini--sync">
+                  <div class="uc-mini__head">Двусторонняя синхронизация</div>
+                  <div class="uc-sync">
+                    <div class="uc-sync__box">Lima</div>
+                    <div class="uc-sync__arrows">
+                      <div class="uc-sync__arrow">→</div>
+                      <div class="uc-sync__arrow">←</div>
+                    </div>
+                    <div class="uc-sync__box uc-sync__box--alt">1С УТ</div>
+                  </div>
+                  <div class="uc-sync__list">
+                    <div>✓ Заказы и отгрузки</div>
+                    <div>✓ Приходные/расходные</div>
+                    <div>✓ Договоры, контрагенты</div>
+                    <div>✓ Товары и остатки</div>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <button class="usecases__nav usecases__nav--next" data-carousel-next aria-label="Следующий">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+        </button>
+
+        <div class="usecases__dots" data-carousel-dots></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section class="section section--alt">
+    <div class="container">
+      <header class="section__head" data-reveal>
+        <span class="eyebrow">Наши продукты</span>
+        <h2>Три приложения — один процесс</h2>
+        <p class="section__subtitle">Админка, CRM и мобильный агент связаны единой моделью данных. Медпред работает в поле, менеджер согласовывает заказ, руководство видит аналитику — без переключений между системами.</p>
+      </header>
+
+      <div class="products-row" data-reveal-stagger>
+        <article class="product-card">
+          <div class="product-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M3 9h18M9 21V9"/></svg>
+          </div>
+          <span class="tag">Админка · порт 5174</span>
+          <h3>Admin Panel</h3>
+          <p>Центр управления: пользователи, роли, гранты, компании, справочники, настройки. Единое место для конфигурации всей экосистемы Lima.</p>
+          <a href="/products.html#admin" class="product-card__link">Подробнее →</a>
+        </article>
+
+        <article class="product-card">
+          <div class="product-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 5h16v11H4z"/><path d="M2 20h20M9 5V3h6v2"/></svg>
+          </div>
+          <span class="tag">CRM · порт 5175 / 5176</span>
+          <h3>CRM для менеджеров</h3>
+          <p>Обработка заявок, ценовая матрица, согласование отгрузок, склад, касса, аналитика и экспорт. Веб-интерфейс для офиса с полным циклом продаж.</p>
+          <a href="/products.html#crm" class="product-card__link">Подробнее →</a>
+        </article>
+
+        <article class="product-card">
+          <div class="product-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg>
+          </div>
+          <span class="tag">Agent PWA · порт 5173</span>
+          <h3>Mobile Agent</h3>
+          <p>Приложение для медпредставителей в поле: визиты, GPS, презентации препаратов, заявки, голосовой AI-ассистент на базе Gemini.</p>
+          <a href="/products.html#agent" class="product-card__link">Подробнее →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- MODULES PREVIEW -->
+  <section class="section">
+    <div class="container">
+      <header class="section__head" data-reveal>
+        <span class="eyebrow">Модули платформы</span>
+        <h2>Всё необходимое в одной системе</h2>
+        <p class="section__subtitle">7 функциональных модулей покрывают полный цикл — от первого визита к врачу до сверки с бухгалтерией.</p>
+      </header>
+
+      <div class="modules-preview" data-reveal-stagger>
+        <div class="module-chip">
+          <div class="module-chip__num">01</div>
+          <div>
+            <h4>CRM</h4>
+            <p>Визиты, фармкружки, двойные визиты, справочники, управление компаниями</p>
+          </div>
+        </div>
+        <div class="module-chip">
+          <div class="module-chip__num">02</div>
+          <div>
+            <h4>Дистрибуция</h4>
+            <p>Заявки, статусы, ценовая матрица, кредитные лимиты, экспорт заказов</p>
+          </div>
+        </div>
+        <div class="module-chip">
+          <div class="module-chip__num">03</div>
+          <div>
+            <h4>Склад и касса</h4>
+            <p>Партионный учёт, остатки в реальном времени, возвраты, инвентаризация</p>
+          </div>
+        </div>
+        <div class="module-chip">
+          <div class="module-chip__num">04</div>
+          <div>
+            <h4>Логистика</h4>
+            <p>Маршруты, GPS-мониторинг курьеров, shipments, кабинет логиста</p>
+          </div>
+        </div>
+        <div class="module-chip">
+          <div class="module-chip__num">05</div>
+          <div>
+            <h4>Корпоративный портал</h4>
+            <p>База знаний, новости, документооборот, управление сотрудниками</p>
+          </div>
+        </div>
+        <div class="module-chip">
+          <div class="module-chip__num">06</div>
+          <div>
+            <h4>Аналитика</h4>
+            <p>Дашборды, отчёты, KPI медпредставителей, экспорт в Excel/PNG</p>
+          </div>
+        </div>
+      </div>
+
+      <div style="text-align:center;margin-top:48px" data-reveal>
+        <a href="/modules.html" class="btn btn--ghost">Все модули →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY / FEATURE SPLIT -->
+  <section class="section section--alt">
+    <div class="container">
+      <div class="feature-split">
+        <div data-reveal>
+          <span class="eyebrow">Почему Lima</span>
+          <h2 class="h-section" style="margin:18px 0 20px">Автономно или с 1С — выбираете вы</h2>
+          <p class="section__subtitle">Собственный модуль склада и кассы позволяет запускаться без лицензий 1С УТ, а для крупных холдингов работает двусторонняя синхронизация. Lima растёт вместе с бизнесом.</p>
+        </div>
+
+        <ul class="feature-list" data-reveal-stagger>
+          <li>
+            <span class="feature-list__ico">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+            </span>
+            <div>
+              <h4>Специализация на фарме</h4>
+              <p>Визиты к врачам, фармкружки, ценовая матрица по препаратам, GPS — продукт собран экспертами отрасли, а не заточен из универсального ERP.</p>
+            </div>
+          </li>
+          <li>
+            <span class="feature-list__ico">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+            </span>
+            <div>
+              <h4>PWA для медпредставителей</h4>
+              <p>Мобильное приложение с GPS, офлайн-режимом, голосовым AI-ассистентом. Работает на iOS, Android, Windows и macOS без магазинов приложений.</p>
+            </div>
+          </li>
+          <li>
+            <span class="feature-list__ico">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+            </span>
+            <div>
+              <h4>Микросервисная архитектура</h4>
+              <p>15+ независимых сервисов, REST API, API Gateway. Горизонтальное масштабирование и встроенная интеграция с внешними системами.</p>
+            </div>
+          </li>
+          <li>
+            <span class="feature-list__ico">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+            </span>
+            <div>
+              <h4>RBAC и аудит действий</h4>
+              <p>JWT-аутентификация, тонкие гранты (19 ролевых прав), журнал действий пользователей — всё готово для корпоративных требований безопасности.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- CASES -->
+  <section class="section">
+    <div class="container">
+      <header class="section__head" data-reveal>
+        <span class="eyebrow">Кейсы</span>
+        <h2>Компании, которые уже с Lima</h2>
+        <p class="section__subtitle">От небольшой команды до холдингов с сотнями полевых сотрудников.</p>
+      </header>
+
+      <div class="cases-grid" data-reveal-stagger>
+        <article class="case-card">
+          <span class="case-tag">Холдинг · 400+ пользователей</span>
+          <h3>Фармацевтический холдинг</h3>
+          <p class="case-task">Автоматизировать работу медпредставителей и связать с учётной системой 1С УТ.</p>
+          <ul class="case-results">
+            <li>+35% количества визитов</li>
+            <li>−50% времени обработки заказов</li>
+            <li>NPS 8.2 / 10</li>
+            <li>Прозрачность от визита до доставки</li>
+          </ul>
+        </article>
+
+        <article class="case-card">
+          <span class="case-tag">Маркетинговая группа · 50+</span>
+          <h3>Контроль поля и аналитика</h3>
+          <p class="case-task">Повысить прозрачность работы МП и оценивать эффективность продвижения препаратов.</p>
+          <ul class="case-results">
+            <li>Конверсия визит → клиент 40%</li>
+            <li>Zero churn по клиентам</li>
+            <li>+25% к продажам</li>
+            <li>Рост дисциплины сотрудников</li>
+          </ul>
+        </article>
+
+        <article class="case-card">
+          <span class="case-tag">Средний бизнес · 15 МП</span>
+          <h3>Автоматизация без 1С</h3>
+          <p class="case-task">Запустить продажи и складской учёт без инвестиций в ERP-лицензии.</p>
+          <ul class="case-results">
+            <li>Запуск за 2 недели</li>
+            <li>Экономия ~$10 000 / год на 1С</li>
+            <li>Единая система склад + CRM</li>
+            <li>Готовность к масштабированию</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- TECH -->
+  <section class="section section--dark">
+    <div class="container">
+      <header class="section__head" data-reveal>
+        <span class="eyebrow">Технологический стек</span>
+        <h2 style="color:#fff">Современно. Надёжно. Масштабируемо.</h2>
+        <p class="section__subtitle">Продакшн-инфраструктура, которая выдерживает ежедневную работу сотен медпредставителей в поле.</p>
+      </header>
+
+      <div class="tech-grid" data-reveal-stagger>
+        <div class="tech-chip"><div class="t">Backend</div><div class="d">.NET 8, C#, Dapper, MS SQL / PostgreSQL, AutoMapper, NLog</div></div>
+        <div class="tech-chip"><div class="t">Frontend</div><div class="d">Vue.js 3, Vite, Pinia, Tailwind + Naive UI</div></div>
+        <div class="tech-chip"><div class="t">Mobile / PWA</div><div class="d">Progressive Web App, iOS · Android · Windows · macOS</div></div>
+        <div class="tech-chip"><div class="t">Security</div><div class="d">JWT, RBAC, гранты, аудит действий пользователей</div></div>
+        <div class="tech-chip"><div class="t">AI</div><div class="d">Gemini API — голосовой ассистент для медпредставителей</div></div>
+        <div class="tech-chip"><div class="t">Integrations</div><div class="d">1С УТ, Yandex Maps, Telegram Bot API</div></div>
+        <div class="tech-chip"><div class="t">DevOps</div><div class="d">Docker, Docker Compose, CI/CD pipelines</div></div>
+        <div class="tech-chip"><div class="t">Architecture</div><div class="d">15+ микросервисов, REST API, API Gateway (Ocelot)</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section">
+    <div class="container">
+      <div class="cta-panel" data-reveal>
+        <h2>Готовы к цифровой трансформации?</h2>
+        <p>Покажем систему на реальных данных, рассчитаем стоимость под ваши процессы и поможем выбрать сценарий внедрения — автономный или с интеграцией 1С.</p>
+        <div class="btn-group">
+          <a href="/contacts.html" class="btn btn--primary btn--lg">
+            Запросить демо
+            <span class="btn__arrow">→</span>
+          </a>
+          <a href="/products.html" class="btn btn--outline-light btn--lg" style="background:rgba(255,255,255,0.08);color:#fff;border-color:rgba(255,255,255,0.28)">
+            Изучить продукты
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="site-footer__brand">
+      <div class="brand-row">
+        <img src="/logo.png" alt="Lima" />
+      </div>
+      <p>Light Intellectual Management Accounting. ERP + CRM для фармацевтических компаний. 3 года в продакшене, 400+ пользователей.</p>
+    </div>
+
+    <div class="site-footer__col">
+      <h4>Платформа</h4>
+      <ul>
+        <li><a href="/products.html">Продукты</a></li>
+        <li><a href="/modules.html">Модули</a></li>
+        <li><a href="/industry.html">Фарма</a></li>
+      </ul>
+    </div>
+
+    <div class="site-footer__col">
+      <h4>Компания</h4>
+      <ul>
+        <li><a href="/about.html">О нас</a></li>
+        <li><a href="/contacts.html">Контакты</a></li>
+        <li><a href="/contacts.html">Демо</a></li>
+      </ul>
+    </div>
+
+    <div class="site-footer__col">
+      <h4>Контакты</h4>
+      <ul>
+        <li><a href="mailto:info@limacrm.uz">info@limacrm.uz</a></li>
+        <li><a href="tel:+998901234567">+998 90 123 45 67</a></li>
+        <li><a href="https://t.me/LimaCRM" target="_blank" rel="noopener">Telegram: @LimaCRM</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="site-footer__bottom">
+    <span>© 2026 Lima. Все права защищены.</span>
+    <span>Ташкент, Узбекистан</span>
+  </div>
+</footer>
+
+</body>
+</html>
