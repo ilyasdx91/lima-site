@@ -4,12 +4,12 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#0066FF" />
-  <meta name="description" content="Три продукта Lima: Admin Panel, CRM для менеджеров и мобильное приложение Agent для медицинских представителей." />
+  <meta name="description" content="Два продукта LIMA AI: Lima Field (PWA для медпреда в поле) и Lima CRM (десктоп для менеджера и директора)." />
   <link rel="icon" type="image/png" href="/logo.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
-  <title>Продукты — Lima</title>
+  <title>Продукты — LIMA AI</title>
   <script type="module" src="/src/js/main.js"></script>
 </head>
 <body>
@@ -45,60 +45,14 @@
 <main>
   <section class="products-hero" data-hero-reveal>
     <div class="container">
-      <span class="eyebrow" data-hero-eyebrow>Три продукта — один процесс</span>
-      <h1 data-hero-title>Каждому участнику процесса — <span class="text-gradient">свой интерфейс</span></h1>
-      <p data-hero-lede>Admin Panel, CRM и Mobile Agent объединены единой моделью данных. Медпред фиксирует визит, менеджер согласовывает заказ, администратор управляет правами — все работают в одной экосистеме.</p>
+      <span class="eyebrow" data-hero-eyebrow>Два продукта — одна экосистема</span>
+      <h1 data-hero-title>Lima Field для поля, <span class="text-gradient">Lima CRM для офиса</span></h1>
+      <p data-hero-lede>Медпред в поле работает в PWA с GPS и AI-ассистентом. Директор, менеджеры и администраторы — в одном десктоп-кабинете со всеми 5 модулями платформы.</p>
     </div>
   </section>
 
-  <!-- CRM -->
-  <section class="product-detail" id="crm">
-    <div class="container">
-      <div data-reveal>
-        <span class="eyebrow">CRM для менеджеров · Web</span>
-        <h2>Веб-интерфейс для офиса</h2>
-        <p class="lede">Полный цикл продаж: приём заявок от медпредставителей, ценовая матрица, согласование отгрузок, склад, касса, аналитика и экспорт в Excel/PNG.</p>
-
-        <ul class="checks">
-          <li>Обработка заявок и управление статусами заказов</li>
-          <li>Ценовая матрица с автоматическими наценками по объёму</li>
-          <li>Согласование отгрузок и контроль кредитных лимитов</li>
-          <li>Модуль склада и кассы — автономный учёт без 1С</li>
-          <li>Дашборды, отчёты по регионам, врачам, препаратам</li>
-          <li>19 тонких грантов — гибкое управление правами</li>
-        </ul>
-
-        <div class="meta">
-          <div class="meta-item"><strong>Стек</strong><span>Vue.js 3 · Vite · Pinia · Tailwind</span></div>
-          <div class="meta-item"><strong>Пользователи</strong><span>Менеджеры, логисты, бухгалтеры</span></div>
-          <div class="meta-item"><strong>Порт dev</strong><span>5175 · 5176 (новая версия)</span></div>
-        </div>
-      </div>
-
-      <div class="product-visual product-visual--crm" data-reveal>
-        <div class="pv-head">
-          <div class="dots"><span></span><span></span><span></span></div>
-          <div class="url-bar">crm.lima.uz / orders</div>
-        </div>
-        <div class="pv-body">
-          <div class="pv-kpis">
-            <div class="kpi"><div class="k-label">Заказы</div><div class="k-val">586</div><div class="k-bar"><span style="width:72%"></span></div></div>
-            <div class="kpi"><div class="k-label">Выручка</div><div class="k-val">₽12.4M</div><div class="k-bar"><span style="width:85%"></span></div></div>
-            <div class="kpi"><div class="k-label">Отгрузки</div><div class="k-val">412</div><div class="k-bar"><span style="width:54%"></span></div></div>
-          </div>
-          <div class="pv-rows">
-            <div class="row"><div class="avt">АС</div><div class="nm">Аптека «Сияние»</div><div class="st">Отгружен</div><div class="amt">₽284 000</div></div>
-            <div class="row"><div class="avt">ФМ</div><div class="nm">ФарМедика ООО</div><div class="st st--warn">На складе</div><div class="amt">₽156 200</div></div>
-            <div class="row"><div class="avt">ВЦ</div><div class="nm">Вита Центр</div><div class="st">Отгружен</div><div class="amt">₽98 500</div></div>
-            <div class="row"><div class="avt">ЛФ</div><div class="nm">Лекфарм</div><div class="st st--warn">Согласование</div><div class="amt">₽445 100</div></div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- AGENT -->
-  <section class="product-detail product-detail--alt is-reverse" id="agent">
+  <!-- LIMA FIELD (mobile PWA) -->
+  <section class="product-detail" id="field">
     <div class="container">
       <div class="product-visual product-visual--agent" data-reveal>
         <div class="phone">
@@ -126,68 +80,70 @@
       </div>
 
       <div data-reveal>
-        <span class="eyebrow">Agent PWA · Мобильный</span>
-        <h2>Полевая работа без компромиссов</h2>
-        <p class="lede">Progressive Web App для медицинских представителей: фиксация визитов с GPS, презентации препаратов, создание броней, учёт рабочего времени и голосовой AI-ассистент на Gemini.</p>
+        <span class="eyebrow">Lima Field · PWA для поля</span>
+        <h2>Медпред не тратит время — собирает результат</h2>
+        <p class="lede">Progressive Web App для медицинских представителей и супервайзеров. Визиты с GPS-фиксацией, презентации препаратов, брони, фармкружки и голосовой AI-ассистент на Claude.</p>
 
         <ul class="checks">
-          <li>Планирование и учёт визитов к врачам и в аптеки</li>
-          <li>GPS-навигация и поиск ближайших ЛПУ в радиусе 500м</li>
+          <li>Планирование и учёт визитов к врачам, в аптеки и ЛПУ</li>
+          <li>GPS-фиксация: система знает, где и сколько был медпред</li>
           <li>Презентация препаратов с фиксацией реакции врача</li>
-          <li>Создание броней прямо из приложения</li>
-          <li>Голосовой ассистент Gemini: команды без рук</li>
+          <li>Создание броней и заявок прямо из приложения</li>
+          <li>Фармкружки, двойные визиты с супервайзером</li>
+          <li>AI-ассистент Claude: голосовые команды без рук</li>
           <li>Офлайн-режим с синхронизацией при появлении сети</li>
         </ul>
 
         <div class="meta">
-          <div class="meta-item"><strong>Платформа</strong><span>PWA · iOS · Android · Windows · macOS</span></div>
-          <div class="meta-item"><strong>AI</strong><span>Google Gemini API</span></div>
-          <div class="meta-item"><strong>Порт dev</strong><span>5173</span></div>
+          <div class="meta-item"><strong>Платформа</strong><span>PWA · iOS · Android</span></div>
+          <div class="meta-item"><strong>AI</strong><span>Anthropic Claude</span></div>
+          <div class="meta-item"><strong>Кому</strong><span>Медпреды, супервайзеры, КАМ</span></div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ADMIN -->
-  <section class="product-detail" id="admin">
+  <!-- LIMA CRM (desktop) -->
+  <section class="product-detail product-detail--alt is-reverse" id="crm">
     <div class="container">
       <div data-reveal>
-        <span class="eyebrow">Admin Panel · Web</span>
-        <h2>Центр управления платформой</h2>
-        <p class="lede">Один интерфейс для администрирования пользователей, ролей, грантов, компаний и всех справочников системы. Настраивает платформу под процессы компании без кода.</p>
+        <span class="eyebrow">Lima CRM · Десктоп для офиса</span>
+        <h2>Директор видит всё — в одном кабинете</h2>
+        <p class="lede">Веб-приложение с пятью модулями: ADMIN, CRM-супервайзер, AFINA, SNAB и SALES. У каждой роли свой рабочий стол, но все работают на единой модели данных.</p>
 
         <ul class="checks">
-          <li>Управление пользователями и ролями (RBAC)</li>
-          <li>19 грантов для тонкой настройки прав доступа</li>
-          <li>Мультикомпанийная структура и филиалы</li>
-          <li>Справочники: врачи, препараты, ЛПУ, поставщики</li>
-          <li>Ценовые матрицы и правила ценообразования</li>
-          <li>Аудит действий пользователей</li>
+          <li>ADMIN: пользователи, роли, 19 грантов, справочники</li>
+          <li>CRM: супервайзинг медпредов, планы, маршруты, отчёты</li>
+          <li>AFINA: касса, дебиторка, KPI-дашборды для руководства</li>
+          <li>SNAB: склад, партии, курьеры, отгрузки с GPS</li>
+          <li>SALES: заявки, ценовая матрица, статусы заказов</li>
+          <li>AI Core поверх всех модулей — анализ и подсказки</li>
+          <li>Экспорт в Excel и PNG, интеграция с 1С УТ</li>
         </ul>
 
         <div class="meta">
-          <div class="meta-item"><strong>Стек</strong><span>Vue.js 3 · Vite · Pinia</span></div>
-          <div class="meta-item"><strong>Пользователи</strong><span>Администраторы, супер-пользователи</span></div>
-          <div class="meta-item"><strong>Порт dev</strong><span>5174</span></div>
+          <div class="meta-item"><strong>Стек</strong><span>Vue 3 · Vite · Pinia · Tailwind</span></div>
+          <div class="meta-item"><strong>AI</strong><span>Anthropic Claude</span></div>
+          <div class="meta-item"><strong>Кому</strong><span>Директор, менеджеры, финдир, логист, админ</span></div>
         </div>
       </div>
 
-      <div class="product-visual product-visual--admin" data-reveal>
+      <div class="product-visual product-visual--crm" data-reveal>
         <div class="pv-head">
           <div class="dots"><span></span><span></span><span></span></div>
-          <div class="url-bar">admin.lima.uz / users</div>
+          <div class="url-bar">app.lima.ai / dashboard</div>
         </div>
         <div class="pv-body">
           <div class="pv-kpis">
-            <div class="kpi"><div class="k-label">Пользователей</div><div class="k-val">428</div><div class="k-bar"><span style="width:82%"></span></div></div>
-            <div class="kpi"><div class="k-label">Компаний</div><div class="k-val">12</div><div class="k-bar"><span style="width:40%"></span></div></div>
-            <div class="kpi"><div class="k-label">Ролей</div><div class="k-val">8</div><div class="k-bar"><span style="width:24%"></span></div></div>
+            <div class="kpi"><div class="k-label">Визитов</div><div class="k-val">1 284</div><div class="k-bar"><span style="width:72%"></span></div></div>
+            <div class="kpi"><div class="k-label">Аптек в базе</div><div class="k-val">4 898</div><div class="k-bar"><span style="width:85%"></span></div></div>
+            <div class="kpi"><div class="k-label">Медпредов</div><div class="k-val">400+</div><div class="k-bar"><span style="width:94%"></span></div></div>
           </div>
           <div class="pv-rows">
-            <div class="row"><div class="avt">ИК</div><div class="nm">Иванов К. · Медпред</div><div class="st">Активен</div><div class="amt">5 грантов</div></div>
-            <div class="row"><div class="avt">МА</div><div class="nm">Мирзаева А. · Менеджер</div><div class="st">Активен</div><div class="amt">12 грантов</div></div>
-            <div class="row"><div class="avt">СР</div><div class="nm">Сафаров Р. · Логист</div><div class="st">Активен</div><div class="amt">7 грантов</div></div>
-            <div class="row"><div class="avt">ДО</div><div class="nm">Директор · Admin</div><div class="st">Root</div><div class="amt">19 грантов</div></div>
+            <div class="row"><div class="avt">МГ</div><div class="nm">МАО Group · Ташкент</div><div class="st">В работе</div><div class="amt">112 МП</div></div>
+            <div class="row"><div class="avt">LK</div><div class="nm">Lekko · пилот 2026</div><div class="st st--warn">Onboarding</div><div class="amt">24 МП</div></div>
+            <div class="row"><div class="avt">АС</div><div class="nm">Аптека «Сияние» · Ташкент</div><div class="st">Отгружен</div><div class="amt">₽284 000</div></div>
+            <div class="row"><div class="avt">ВЦ</div><div class="nm">Вита Центр · Самарканд</div><div class="st">Отгружен</div><div class="amt">₽98 500</div></div>
           </div>
         </div>
       </div>
@@ -198,11 +154,11 @@
   <section class="section section--alt">
     <div class="container">
       <div class="cta-panel" data-reveal>
-        <h2>Посмотрите все три продукта в деле</h2>
-        <p>Запросите демонстрацию и мы покажем работу связки Admin + CRM + Agent на сценарии из вашей компании.</p>
+        <h2>Посмотрите оба продукта в связке</h2>
+        <p>Запросите демонстрацию — покажем, как медпред в поле заводит заявку в Lima Field, а директор через минуту видит её в Lima CRM.</p>
         <div class="btn-group">
           <a href="/contacts.html" class="btn btn--primary btn--lg">Запросить демо<span class="btn__arrow">→</span></a>
-          <a href="/modules.html" class="btn btn--outline-light btn--lg" style="background:rgba(255,255,255,0.08);color:#fff;border-color:rgba(255,255,255,0.28)">Модули системы</a>
+          <a href="/modules.html" class="btn btn--outline-light btn--lg" style="background:rgba(255,255,255,0.08);color:#fff;border-color:rgba(255,255,255,0.28)">5 модулей + AI Core</a>
         </div>
       </div>
     </div>
@@ -235,8 +191,8 @@
       <h4>Контакты</h4>
       <ul>
         <li><a href="mailto:info@limacrm.uz">info@limacrm.uz</a></li>
-        <li><a href="tel:+998901234567">+998 90 123 45 67</a></li>
-        <li><a href="https://t.me/LimaCRM" target="_blank" rel="noopener">Telegram: @LimaCRM</a></li>
+        <li><a href="tel:+998887445599">+998 88 744 55 99</a></li>
+        <li><a href="https://t.me/PM_LIMA" target="_blank" rel="noopener">Telegram: @PM_LIMA</a></li>
       </ul>
     </div>
   </div>

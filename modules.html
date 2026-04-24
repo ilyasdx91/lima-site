@@ -4,12 +4,12 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#0066FF" />
-  <meta name="description" content="Модули Lima ERP: CRM, дистрибуция, склад, логистика, портал, аналитика, снабжение." />
+  <meta name="description" content="Модули LIMA AI: CRM, Admin, AI Core, Afina (финансы), Snab (снабжение/склад), Sales (дистрибуция)." />
   <link rel="icon" type="image/png" href="/logo.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
-  <title>Модули — Lima</title>
+  <title>Модули — LIMA AI</title>
   <script type="module" src="/src/js/main.js"></script>
 </head>
 <body>
@@ -43,115 +43,103 @@
 <main>
   <section class="modules-hero" data-hero-reveal>
     <div class="container">
-      <span class="eyebrow" data-hero-eyebrow>7 модулей ERP-платформы</span>
-      <h1 data-hero-title>Всё необходимое в одной системе</h1>
-      <p data-hero-lede>От визита медицинского представителя до сверки с 1С — каждый модуль работает автономно и связан с остальными через единую модель данных.</p>
+      <span class="eyebrow" data-hero-eyebrow>Экосистема LIMA AI · 5 модулей + AI Core</span>
+      <h1 data-hero-title>Единая платформа для фарм-компании</h1>
+      <p data-hero-lede>ADMIN, CRM, AFINA, SNAB и SALES обмениваются данными в реальном времени, а AI Core объединяет их в один интеллектуальный контур.</p>
     </div>
   </section>
 
   <section class="section">
     <div class="container">
       <div class="modules-big" data-reveal-stagger>
-        <article class="module-big">
+        <article class="module-big" style="--mod-c:#4D7BFA">
           <div class="module-big__top"><div class="num">01</div><span class="tag">В проде</span></div>
-          <h3>CRM — Визиты и отношения</h3>
-          <p class="summary">Ядро системы для медицинских представителей и менеджеров продаж — управление отношениями с врачами, аптеками и ЛПУ.</p>
+          <h3>ADMIN — ядро системы</h3>
+          <p class="summary">Административная панель для настройки ролей, грантов, справочников и контроля всей платформы.</p>
           <ul class="features">
-            <li>Планирование и учёт визитов к врачам</li>
-            <li>Визиты в аптеки и ЛПУ с GPS-фиксацией</li>
+            <li>Пользователи, роли, 19 грантов доступа</li>
+            <li>Справочники: врачи, аптеки, ЛПУ, препараты</li>
+            <li>Настройка регионов, филиалов, команд</li>
+            <li>Журнал событий и аудит действий</li>
+            <li>Интеграции и управление API</li>
+            <li>Конфигурация всей экосистемы</li>
+          </ul>
+          <div class="users"><strong>Для:</strong> IT-администраторы, руководители ИТ, владельцы бизнеса</div>
+        </article>
+
+        <article class="module-big" style="--mod-c:#E85C9D">
+          <div class="module-big__top"><div class="num">02</div><span class="tag">В проде</span></div>
+          <h3>CRM — полевая работа</h3>
+          <p class="summary">Мобильное приложение для медпредставителей и кабинет супервайзера — визиты к врачам, аптекам и ЛПУ с GPS.</p>
+          <ul class="features">
+            <li>Планирование и учёт визитов с GPS-фиксацией</li>
+            <li>Визиты к врачам, в аптеки и ЛПУ</li>
             <li>Фармкружки и групповые презентации</li>
             <li>Двойные визиты с супервайзером</li>
-            <li>Справочники врачей, препаратов, ЛПУ</li>
-            <li>Учёт рабочего времени с GPS</li>
+            <li>Учёт рабочего времени и маршрутов</li>
+            <li>Онлайн-кабинет для менеджеров и КАМ</li>
           </ul>
-          <div class="users"><strong>Для:</strong> МП, региональные менеджеры, продакт-менеджеры</div>
+          <div class="users"><strong>Для:</strong> Медпреды, супервайзеры, региональные менеджеры, КАМ</div>
         </article>
 
-        <article class="module-big">
-          <div class="module-big__top"><div class="num">02</div><span class="tag">В проде</span></div>
-          <h3>Дистрибуция — Управление заказами</h3>
-          <p class="summary">Полный путь заявки от медпредставителя до отгрузки со склада с контролем на каждом этапе.</p>
-          <ul class="features">
-            <li>Приём и обработка заявок от МП</li>
-            <li>Статусы: новый → утверждён → отгружен → доставлен</li>
-            <li>Ценовая матрица с наценками по объёму</li>
-            <li>Кредитные лимиты и лимитирование</li>
-            <li>Расходные ордера и детализация</li>
-            <li>Экспорт заказов</li>
-          </ul>
-          <div class="users"><strong>Для:</strong> Менеджеры продаж, отдел дебиторской задолженности</div>
-        </article>
-
-        <article class="module-big">
+        <article class="module-big" style="--mod-c:#F59E0B">
           <div class="module-big__top"><div class="num">03</div><span class="tag">В проде</span></div>
-          <h3>Склад и касса</h3>
-          <p class="summary">Автономный складской учёт без необходимости внедрения 1С УТ — работает из коробки.</p>
+          <h3>AFINA — финансы и аналитика</h3>
+          <p class="summary">Финансовый контур: касса, дебиторка, сверки и аналитические дашборды для топ-менеджмента.</p>
+          <ul class="features">
+            <li>Касса: приход, расход, ордера</li>
+            <li>Контроль дебиторской задолженности</li>
+            <li>Кредитные лимиты клиентов</li>
+            <li>Дашборды KPI по регионам и командам</li>
+            <li>Отчёты для руководства и экспорт</li>
+            <li>Сверки с 1С УТ</li>
+          </ul>
+          <div class="users"><strong>Для:</strong> Финансовые директора, бухгалтеры, аналитики, топ-менеджмент</div>
+        </article>
+
+        <article class="module-big" style="--mod-c:#EF4444">
+          <div class="module-big__top"><div class="num">04</div><span class="tag">В проде</span></div>
+          <h3>SNAB — склад и снабжение</h3>
+          <p class="summary">Складской и логистический контур: приход, отгрузка, курьеры, партии и сроки годности.</p>
           <ul class="features">
             <li>Приходные и расходные накладные</li>
-            <li>Партионный учёт со сроками годности</li>
-            <li>Контроль остатков в реальном времени</li>
-            <li>Возвраты товаров</li>
-            <li>Инвентаризация и несколько складов</li>
-            <li>Ценовые матрицы</li>
-          </ul>
-          <div class="users"><strong>Для:</strong> Складовщики, менеджеры по складу, бухгалтеры</div>
-        </article>
-
-        <article class="module-big">
-          <div class="module-big__top"><div class="num">04</div><span class="tag">В проде</span></div>
-          <h3>Логистика</h3>
-          <p class="summary">Управление доставками, мониторинг курьеров и диспетчерский контроль в одном кабинете логиста.</p>
-          <ul class="features">
-            <li>Планирование маршрутов</li>
-            <li>GPS-мониторинг курьеров в реальном времени</li>
-            <li>Управление отгрузками (shipments)</li>
-            <li>Мобильное приложение для курьеров</li>
+            <li>Партионный учёт, сроки годности, FEFO</li>
+            <li>Несколько складов и инвентаризация</li>
+            <li>Shipments: планирование и контроль отгрузок</li>
+            <li>GPS-мониторинг курьеров, мобильное приложение</li>
             <li>Интеграция с Yandex Maps</li>
-            <li>История и статусы доставок</li>
           </ul>
-          <div class="users"><strong>Для:</strong> Логисты, курьеры, диспетчеры</div>
+          <div class="users"><strong>Для:</strong> Кладовщики, логисты, курьеры, диспетчеры</div>
         </article>
 
-        <article class="module-big">
+        <article class="module-big" style="--mod-c:#1FC36B">
           <div class="module-big__top"><div class="num">05</div><span class="tag">В проде</span></div>
-          <h3>Корпоративный портал</h3>
-          <p class="summary">Внутренние коммуникации, база знаний и документооборот в единой среде компании.</p>
+          <h3>SALES — дистрибуция и заказы</h3>
+          <p class="summary">Полный путь заявки: от медпреда и КАМ до утверждения, отгрузки и доставки клиенту.</p>
           <ul class="features">
-            <li>База знаний с файлами</li>
-            <li>Новости и объявления</li>
-            <li>Документооборот</li>
-            <li>Управление сотрудниками</li>
-            <li>Корпоративные справочники</li>
+            <li>Приём заявок от медпредов и КАМ</li>
+            <li>Ценовая матрица с наценками по объёму</li>
+            <li>Статусы: новый → утверждён → отгружен → доставлен</li>
+            <li>Кредитные лимиты и лимитирование по клиентам</li>
+            <li>Возвраты и ТТН</li>
+            <li>Тариф от оборота — 0.5%</li>
           </ul>
-          <div class="users"><strong>Для:</strong> Все сотрудники компании</div>
+          <div class="users"><strong>Для:</strong> Менеджеры продаж, КАМ, коммерческие директора</div>
         </article>
 
-        <article class="module-big">
-          <div class="module-big__top"><div class="num">06</div><span class="tag">В проде</span></div>
-          <h3>Аналитика</h3>
-          <p class="summary">Дашборды для топ-менеджмента и KPI-отчёты по всем бизнес-процессам.</p>
+        <article class="module-big module-big--ai" style="--mod-c:#9B5CFF">
+          <div class="module-big__top"><div class="num">06</div><span class="tag tag--ai">AI · Claude</span></div>
+          <h3>AI CORE — интеллектуальное ядро</h3>
+          <p class="summary">Связующий контур всей экосистемы: анализирует данные из всех модулей, подсказывает решения и автоматизирует рутину.</p>
           <ul class="features">
-            <li>Дашборды для руководства</li>
-            <li>Отчёты по визитам и продажам</li>
-            <li>KPI медпредставителей</li>
-            <li>Выполнение планов по регионам</li>
-            <li>Аналитика по врачам и препаратам</li>
-            <li>Экспорт в Excel и PNG</li>
+            <li>Автоматический анализ эффективности визитов</li>
+            <li>Подсказки по приоритетным клиентам и маршрутам</li>
+            <li>Прогноз выполнения плана по регионам</li>
+            <li>Распознавание и обработка документов</li>
+            <li>Голосовой ассистент для полевой команды</li>
+            <li>Базируется на Anthropic Claude</li>
           </ul>
-          <div class="users"><strong>Для:</strong> Директора, топ-менеджмент, филд-менеджеры</div>
-        </article>
-
-        <article class="module-big">
-          <div class="module-big__top"><div class="num">07</div><span class="tag tag--soon">Roadmap</span></div>
-          <h3>Снабжение</h3>
-          <p class="summary">Управление закупками, поставщиками и контрактами — готовится к релизу в следующем квартале.</p>
-          <ul class="features">
-            <li>Управление поставщиками</li>
-            <li>Планирование закупок</li>
-            <li>Контроль приходов товара</li>
-            <li>Управление контрактами</li>
-          </ul>
-          <div class="users"><strong>Для:</strong> Закупщики, снабженцы, категорийные менеджеры</div>
+          <div class="users"><strong>Для:</strong> Всех ролей — директора, медпреды, супервайзеры, КАМ</div>
         </article>
       </div>
     </div>
@@ -199,7 +187,7 @@
     </div>
     <div class="site-footer__col"><h4>Платформа</h4><ul><li><a href="/products.html">Продукты</a></li><li><a href="/modules.html">Модули</a></li><li><a href="/industry.html">Фарма</a></li></ul></div>
     <div class="site-footer__col"><h4>Компания</h4><ul><li><a href="/about.html">О нас</a></li><li><a href="/contacts.html">Контакты</a></li><li><a href="/contacts.html">Демо</a></li></ul></div>
-    <div class="site-footer__col"><h4>Контакты</h4><ul><li><a href="mailto:info@limacrm.uz">info@limacrm.uz</a></li><li><a href="tel:+998901234567">+998 90 123 45 67</a></li><li><a href="https://t.me/LimaCRM" target="_blank" rel="noopener">Telegram: @LimaCRM</a></li></ul></div>
+    <div class="site-footer__col"><h4>Контакты</h4><ul><li><a href="mailto:info@limacrm.uz">info@limacrm.uz</a></li><li><a href="tel:+998887445599">+998 88 744 55 99</a></li><li><a href="https://t.me/PM_LIMA" target="_blank" rel="noopener">Telegram: @PM_LIMA</a></li></ul></div>
   </div>
   <div class="site-footer__bottom"><span>© 2026 Lima. Все права защищены.</span><span>Ташкент, Узбекистан</span></div>
 </footer>

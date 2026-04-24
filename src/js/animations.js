@@ -150,4 +150,139 @@ export function initAnimations() {
       gsap.to(el, { y: 0, duration: 0.35, ease: EASE });
     });
   });
+
+  // Ecosystem: reveal + floating chips
+  const ecoCore = document.querySelector('.ecosystem__core');
+  const ecoChips = document.querySelectorAll('[data-eco-chip]');
+  if (ecoCore) {
+    gsap.from(ecoCore, {
+      scale: 0.85,
+      opacity: 0,
+      duration: 1.0,
+      ease: EASE,
+      scrollTrigger: { trigger: ecoCore, start: 'top 85%', once: true },
+    });
+  }
+  if (ecoChips.length) {
+    gsap.from(ecoChips, {
+      opacity: 0,
+      y: 24,
+      scale: 0.92,
+      duration: 0.7,
+      ease: EASE,
+      stagger: 0.12,
+      scrollTrigger: { trigger: ecoChips[0].closest('.ecosystem'), start: 'top 75%', once: true },
+    });
+
+    // Endless gentle floating — у каждого своя фаза и амплитуда
+    ecoChips.forEach((chip, i) => {
+      gsap.to(chip, {
+        y: `+=${6 + (i % 3) * 3}`,
+        duration: 3 + (i * 0.25),
+        repeat: -1,
+        yoyo: true,
+        ease: 'sine.inOut',
+        delay: i * 0.15,
+      });
+    });
+  }
+
+  // Workflow steps: stagger + numbered counter bounce
+  const wfSteps = document.querySelectorAll('.wf-step');
+  if (wfSteps.length) {
+    gsap.from(wfSteps, {
+      y: 30,
+      opacity: 0,
+      scale: 0.94,
+      duration: 0.55,
+      ease: EASE,
+      stagger: 0.09,
+      scrollTrigger: { trigger: wfSteps[0].closest('.workflow'), start: 'top 80%', once: true },
+    });
+
+    wfSteps.forEach((step) => {
+      const num = step.querySelector('.wf-step__num');
+      const ico = step.querySelector('.wf-step__ico');
+      step.addEventListener('mouseenter', () => {
+        if (num) gsap.to(num, { scale: 1.1, duration: 0.3, ease: EASE });
+        if (ico) gsap.to(ico, { y: -4, rotate: -4, duration: 0.35, ease: EASE });
+      });
+      step.addEventListener('mouseleave', () => {
+        if (num) gsap.to(num, { scale: 1, duration: 0.35, ease: EASE });
+        if (ico) gsap.to(ico, { y: 0, rotate: 0, duration: 0.4, ease: EASE });
+      });
+    });
+  }
+
+  // Compare table: row-by-row reveal
+  const compareRows = document.querySelectorAll('.compare__row');
+  if (compareRows.length) {
+    gsap.from(compareRows, {
+      x: -30,
+      opacity: 0,
+      duration: 0.55,
+      ease: EASE,
+      stagger: 0.07,
+      scrollTrigger: { trigger: '.compare', start: 'top 80%', once: true },
+    });
+
+    // Subtle glow pulse on hero row
+    const heroRow = document.querySelector('.compare__row--hero');
+    if (heroRow) {
+      gsap.to(heroRow, {
+        boxShadow: '0 0 0 1px rgba(77, 123, 250, 0.5), 0 0 40px rgba(77, 123, 250, 0.2)',
+        duration: 2.2,
+        repeat: -1,
+        yoyo: true,
+        ease: 'sine.inOut',
+      });
+    }
+  }
+
+  // Pricing plans: lift reveal + featured pulse
+  const plans = document.querySelectorAll('.plan');
+  if (plans.length) {
+    gsap.from(plans, {
+      y: 50,
+      opacity: 0,
+      scale: 0.95,
+      duration: 0.7,
+      ease: EASE,
+      stagger: 0.13,
+      scrollTrigger: { trigger: '.pricing', start: 'top 80%', once: true },
+    });
+
+    plans.forEach((plan) => {
+      const isFeatured = plan.classList.contains('plan--featured');
+      plan.addEventListener('mouseenter', () => {
+        gsap.to(plan, { y: isFeatured ? -14 : -6, duration: 0.35, ease: EASE });
+      });
+      plan.addEventListener('mouseleave', () => {
+        gsap.to(plan, { y: isFeatured ? -8 : 0, duration: 0.4, ease: EASE });
+      });
+    });
+
+    // Ribbon shimmer on featured
+    const ribbon = document.querySelector('.plan--featured .plan__ribbon');
+    if (ribbon) {
+      gsap.to(ribbon, {
+        backgroundPosition: '200% center',
+        duration: 3,
+        repeat: -1,
+        ease: 'none',
+      });
+    }
+  }
+
+  // Client tiles: tilt on hover + ghost pulse
+  const clientTiles = document.querySelectorAll('.client-tile');
+  clientTiles.forEach((tile) => {
+    const isGhost = tile.classList.contains('client-tile--ghost');
+    tile.addEventListener('mouseenter', () => {
+      gsap.to(tile, { y: -5, scale: isGhost ? 1.02 : 1.015, duration: 0.35, ease: EASE });
+    });
+    tile.addEventListener('mouseleave', () => {
+      gsap.to(tile, { y: 0, scale: 1, duration: 0.4, ease: EASE });
+    });
+  });
 }
