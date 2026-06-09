@@ -1,0 +1,75 @@
+@use 'variables' as *;
+
+// === Demo modal (Запросить демо) ===
+// Оверлей инжектится через JS (demo-modal.js) на каждую страницу.
+// Форма внутри переиспользует .contact-form (стили в pages/_contacts.scss).
+.demo-modal {
+  position: fixed;
+  inset: 0;
+  z-index: $z-modal;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+
+  &.is-open {
+    display: flex;
+  }
+
+  &__backdrop {
+    position: absolute;
+    inset: 0;
+    background: rgba($night, 0.55);
+  }
+
+  &__box {
+    position: relative;
+    z-index: 1;
+    width: min(440px, 100%);
+    max-height: 92vh;
+    overflow-y: auto;
+    border-radius: $radius-lg;
+    background: $white;
+    box-shadow: $shadow-lg;
+    animation: demo-modal-in $t-base both;
+  }
+
+  &__close {
+    position: absolute;
+    top: 14px;
+    right: 14px;
+    width: 34px;
+    height: 34px;
+    border: none;
+    background: transparent;
+    border-radius: $radius-sm;
+    font-size: 26px;
+    line-height: 1;
+    color: $text-muted;
+    cursor: pointer;
+    transition: color $t-fast, background $t-fast;
+
+    &:hover {
+      color: $night;
+      background: $snow;
+    }
+  }
+
+  // Внутри модалки у формы нет своей рамки/тени — их даёт __box.
+  .contact-form {
+    border: none;
+    box-shadow: none;
+    padding: 36px 30px;
+  }
+}
+
+@keyframes demo-modal-in {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
