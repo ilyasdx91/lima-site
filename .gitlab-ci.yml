@@ -1,0 +1,63 @@
+stages:
+  - build
+  - deploy
+
+variables:
+  IMAGE: front-landing
+  DOCKER_TLS_CERTDIR: ""
+
+.build_template:
+  image: docker:latest
+  services:
+    - docker:dind
+
+build:dev:
+  extends: .build_template
+  stage: build
+  tags: [build]
+  environment: dev
+  rules:
+    - if: $CI_COMMIT_BRANCH == "dev"
+  before_script:
+    - echo "$REGISTRY_PASSWORD" | docker login "$REGISTRY_URL" -u "$REGISTRY_USER" --password-stdin
+  script:
+    - docker build -t $REGISTRY_URL/lima/$IMAGE-dev:$CI_COMMIT_SHORT_SHA .
+    - docker push $REGISTRY_URL/lima/$IMAGE-dev:$CI_COMMIT_SHORT_SHA
+
+deploy:dev:
+  stage: deploy
+  tags: [deploy-alejandra]
+  environment: dev
+  needs: [build:dev]
+  rules:
+    - if: $CI_COMMIT_BRANCH == "dev"
+  script:
+    - echo "$REGISTRY_PASSWORD" | docker login "$REGISTRY_URL" -u "$REGISTRY_USER" --password-stdin
+    - cd /opt/infra/lima/dev/$IMAGE
+    - IMAGE=$REGISTRY_URL/lima/$IMAGE-dev:$CI_COMMIT_SHORT_SHA docker compose --env-file ../.env.common --env-file .env up -d --pull always
+
+
+build:prod:
+  extends: .build_template
+  stage: build
+  tags: [build]
+  environment: prod
+  rules:
+    - if: $CI_COMMIT_BRANCH == "main"
+  before_script:
+    - echo "$REGISTRY_PASSWORD" | docker login "$REGISTRY_URL" -u "$REGISTRY_USER" --password-stdin
+  script:
+    - docker build -t $REGISTRY_URL/lima/$IMAGE-prod:$CI_COMMIT_SHORT_SHA .
+    - docker push $REGISTRY_URL/lima/$IMAGE-prod:$CI_COMMIT_SHORT_SHA
+
+deploy:prod:
+  stage: deploy
+  tags: [deploy-alejandra]
+  environment: prod
+  needs: [build:prod]
+  rules:
+    - if: $CI_COMMIT_BRANCH == "main"
+  script:
+    - echo "$REGISTRY_PASSWORD" | docker login "$REGISTRY_URL" -u "$REGISTRY_USER" --password-stdin
+    - cd /opt/infra/lima/prod/$IMAGE
+    - IMAGE=$REGISTRY_URL/lima/$IMAGE-prod:$CI_COMMIT_SHORT_SHA docker compose --env-file ../.env.common --env-file .env up -d --pull always
