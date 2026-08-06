@@ -27,6 +27,9 @@
 .module-big {
   --mod-c: #{$brand-blue};
 
+  // Якорь с главной (#admin, #crm…) не должен прятаться под фикс-шапкой
+  scroll-margin-top: calc(#{$header-h} + 24px);
+
   position: relative;
   padding: 36px 32px;
   border-radius: $radius-lg;
